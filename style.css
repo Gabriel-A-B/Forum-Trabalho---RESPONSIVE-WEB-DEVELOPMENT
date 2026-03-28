@@ -1,0 +1,35 @@
+@charset "UTF-08";
+
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+body {
+    width: 100vw;
+}
+
+section {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding: 3em 0em;
+}
+
+.Cabecalho_Titulo {
+    padding: 0.5em 0px;
+    font-size: 2.5rem;
+}
+
+.Conteudo_Titulo {
+    font-size: 2rem;
+    padding: 0.5em 0px;
+}
+
+.Conteudo_texto {
+    width: 80%;
+    margin: auto;
+    padding-top: 1em;
+    text-align: left;
+    font-size: 1.5rem;
+}
